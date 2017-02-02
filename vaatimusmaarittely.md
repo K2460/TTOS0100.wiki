@@ -46,14 +46,9 @@ Tähän profiilikuvaukset
 
 draw.io kikkailut
 
-![](https://openclipart.org/image/800px/svg_to_png/17266/berteh-flow-diagram-symbols.png&disposition=attachment)
-
 ## Asiakaspolku (Customer Journey)
 
 draw.io kikkailut
-
-![](https://openclipart.org/image/800px/svg_to_png/17266/berteh-flow-diagram-symbols.png&disposition=attachment)
-
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
 
