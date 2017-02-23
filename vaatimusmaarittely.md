@@ -42,6 +42,8 @@ moro
 
 Tähän profiilikuvaukset
 
+![Sidosryhmät](http://imgur.com/NWmHMA3)
+
 ## Sidosryhmäkuva (Stakeholder map)
 
 draw.io kikkailut
