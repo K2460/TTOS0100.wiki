@@ -19,12 +19,11 @@
 
 ## Johdatus
 
-tekstiä
-
+Karo Saharinen on tilannut opinnäytetyön arviointijärjestelmän prosessin kuvauksen ja eri vaiheet.
 
 ### Palvelukuvaus
 
-tekstiä
+
 
 ### Vaatimusmäärittelytyön tilaaja
 
