@@ -41,7 +41,7 @@ moro
 
 Tähän profiilikuvaukset
 
-![Sidosryhmäkuva](http://imgur.com/NWmHMA3)
+![Sidosryhmäkuva](http://i.imgur.com/NWmHMA3.png)
 
 ## Sidosryhmäkuva (Stakeholder map)
 
