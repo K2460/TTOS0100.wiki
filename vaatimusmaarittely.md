@@ -25,14 +25,6 @@ Karo Saharinen on tilannut opinnäytetyön arviointijärjestelmän prosessin kuv
 
 Asiakas (Karo) tarvitsee helppokäyttöisen ja sulavan järjestelmän, jonka läpikulku on mahdollisimman automatisoitua sekä vaivatonta. Perusideologiana on, että riittää, kun oppilas syöttää opinnäytetyönsä raakaversion järjestelmään ja prosessi lähtee etenemään eteenpäin automaattisesti. Ensimmäiseksi KV-vastaava saa opinnäytetyön ja hyväksyttyään lähettää sen eteenpäin ohjaajille (1 ja 2). Tässä tapauksessa vastuuhenkilö (Ohjaaja 1) tarkistaa ja korjauttaa opinnäytetyötä oppilaalla kunnes toteaa sen kelvolliseksi eteenpäin lähetettäväksi Ohjaaja 2:lle. Ohjaaja 2 tutkailee, lukee ja mahdollisesti korjauttaa opinnäytetyö opiskelijalla jonka jälkeen opiskelija lähettää ensimmäisen version arviointiin. Arviointisysteemi lähettää viestin muille arvioijille, josta löytyy linkki arviointilomakkeeseen. Kun vastaukset on vastaanotettu, arviointisysteemi hyväksyy ja lähettää arvostelut eteenpäin muille osapuolille.
 
-### Vaatimusmäärittelytyön tilaaja
-
-Karo
-
-### Vaatimusmäärittelyn toimittaja
-
-asd
-
 ## Asiakastarina
 
 moro
