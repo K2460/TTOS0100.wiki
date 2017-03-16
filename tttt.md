@@ -1,1 +1,1 @@
-TTOS0100/asiakasprofiili1.md
+[TTOS0100/asiakasprofiili1.md]
