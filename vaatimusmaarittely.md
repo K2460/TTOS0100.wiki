@@ -76,8 +76,8 @@ tekstiä
 | REQ001 | Vuorovaikutus täytyy toimia järjestelmässä kuittaamalla toiselle osapuolelle muutoksista | Kommunikaatio | Tuomo Miettinen | 
 | REQ002 | Järjestelmä ilmoittaa epäaktiivisuudesta muille käyttäjille | Prosessin eteneminen | Tuomo Miettinen | 
 | REQ003 | Ylläpidolla on oikeukset asettaa esim. ohjaajan ja opiskelijan oikeuksia | Käyttöoikeudet | Tuomo Miettinen | 
-| REQ004 | Vaatimus? | Mikä osa-alue | Tuomo Miettinen | 
-| REQ005 | Vaatimus? | Mikä osa-alue | Tuomo Miettinen | 
+| REQ004 | Ylläpidon pitää pystyä siirtämään oikeuksia poikkeustilanteissa | Käyttöoikeudet | Tuomo Miettinen | 
+| REQ005 | Opiskelijan on mahdollista saada aikaisemmat opinnäytetyöraportin versiot käyttöönsä | Versionhallinta | Tuomo Miettinen | 
 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
