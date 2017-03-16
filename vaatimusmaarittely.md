@@ -39,7 +39,7 @@ Vuorovaikutus ohjaajan ja opiskelijan välillä on jatkuvaa ja kaikki muutokset/
 
 ![Sidosryhmäkuva](http://i.imgur.com/NWmHMA3.png)
 
-Tähän profiilikuvaukset
+### Profiilit
 
 - [Markku](profiili1)
 - [Jari](profiili2)
