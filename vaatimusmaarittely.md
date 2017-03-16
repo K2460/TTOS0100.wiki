@@ -27,7 +27,13 @@ Asiakas (Karo) tarvitsee helppokäyttöisen ja sulavan järjestelmän, jonka lä
 
 ## Asiakastarina
 
-moro
+Ohjaaja 1 asiakastarina
+
+Ensisijaiselle opinnäytetyön ohjaajalle (opettajalle) tulee sähköpostiviesti koulutusvastaavalta, jossa koulutusvastaava pyytää/määrää alkamaan opinnäytetyöohjaajaksi jollekin JAMKin oppilaalle. Viestissä ilmoitetaan ainakin opiskelijan nimi ja opinnäytetyön aihe, tai aihealue.
+
+Opinnäytetyön ohjaaja saa ilmoituksen järjestelmästä, kun opiskelija on esimerkiksi päivittänyt opinnäytetyötään uudempaan versioon, jota ohjaaja voi tarkastella ja tarvittaessa ladata itselleen. Ohjaaja jättää järjestelmään korjausehdotukset, jonka jälkeen opiskelijalle tulee ilmoitus tarkistuksesta ja tarvittavista toimenpiteistä.
+
+Vuorovaikutus ohjaajan ja opiskelijan välillä on jatkuvaa ja kaikki muutokset/tehdyt toiminnot kuitataan vastapuolella. Pätee myös Ohjaaja 2:n tullessa mukaan arviointiprosessiin, jolloin hän ilmoittaa opiskelijalle viimeistelykorjauksista, kunhan on ensin saanut raportin Ohjaaja 1:ltä.
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
