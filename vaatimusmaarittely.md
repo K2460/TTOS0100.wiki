@@ -73,7 +73,7 @@ tekstiä
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| REQ001 | Vuorovaikutus täytyy toimia järjestelmässä kuittaamalla toiselle osapuolelle muutoksista | Mikä osa-alue | Kuka vastaa | 
 | REQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
 | REQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
 | REQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
