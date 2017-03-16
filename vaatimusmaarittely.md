@@ -73,11 +73,11 @@ tekstiä
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ001 | Vuorovaikutus täytyy toimia järjestelmässä kuittaamalla toiselle osapuolelle muutoksista | Mikä osa-alue | Kuka vastaa | 
-| REQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| REQ001 | Vuorovaikutus täytyy toimia järjestelmässä kuittaamalla toiselle osapuolelle muutoksista | Kommunikaatio | Tuomo Miettinen | 
+| REQ002 | Järjestelmä ilmoittaa epäaktiivisuudesta muille käyttäjille | Prosessin eteneminen | Tuomo Miettinen | 
+| REQ003 | Ylläpidolla on oikeukset asettaa esim. ohjaajan ja opiskelijan oikeuksia | Käyttöoikeudet | Tuomo Miettinen | 
+| REQ004 | Vaatimus? | Mikä osa-alue | Tuomo Miettinen | 
+| REQ005 | Vaatimus? | Mikä osa-alue | Tuomo Miettinen | 
 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
