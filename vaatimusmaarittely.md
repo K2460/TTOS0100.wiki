@@ -42,6 +42,7 @@ Vuorovaikutus ohjaajan ja opiskelijan välillä on jatkuvaa ja kaikki muutokset/
 Tähän profiilikuvaukset
 
 - [Markku](profiili1)
+- [Jari](profiili2)
 
 ## Asiakaspolku (Customer Journey)
 
