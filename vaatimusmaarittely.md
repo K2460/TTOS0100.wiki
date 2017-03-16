@@ -31,13 +31,9 @@ moro
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
-Tähän profiilikuvaukset
-
 ![Sidosryhmäkuva](http://i.imgur.com/NWmHMA3.png)
 
-## Sidosryhmäkuva (Stakeholder map)
-
-draw.io kikkailut
+Tähän profiilikuvaukset
 
 ## Asiakaspolku (Customer Journey)
 
