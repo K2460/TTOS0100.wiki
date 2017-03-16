@@ -41,6 +41,8 @@ Vuorovaikutus ohjaajan ja opiskelijan välillä on jatkuvaa ja kaikki muutokset/
 
 Tähän profiilikuvaukset
 
+- [Profiili 1](profiili1)
+
 ## Asiakaspolku (Customer Journey)
 
 draw.io kikkailut
