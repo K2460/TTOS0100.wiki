@@ -1,1 +1,0 @@
-[ttt](https://github.com/K2460/TTOS0100/blob/master/asiakasprofiili1.md)
