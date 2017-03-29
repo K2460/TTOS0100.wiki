@@ -66,8 +66,6 @@ tekstiä
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
-tekstiä
-
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
 | REQ001 | Vuorovaikutus täytyy toimia järjestelmässä kuittaamalla toiselle osapuolelle muutoksista | Kommunikaatio | Tuomo Miettinen | 
@@ -75,11 +73,21 @@ tekstiä
 | REQ003 | Ylläpidolla on oikeukset asettaa esim. ohjaajan ja opiskelijan oikeuksia | Käyttöoikeudet | Tuomo Miettinen | 
 | REQ004 | Ylläpidon pitää pystyä siirtämään oikeuksia poikkeustilanteissa | Käyttöoikeudet | Tuomo Miettinen | 
 | REQ005 | Opiskelijan on mahdollista saada aikaisemmat opinnäytetyöraportin versiot käyttöönsä | Versionhallinta | Tuomo Miettinen | 
+| REQ006 | Ohjaajan pitää pystyä muokkaamaan ja lukemaan raporttia lataamatta sitä | Käyttöoikeudet | Tuomo Miettinen | 
+| REQ007 | Opinnäytetöitä pitää pystyä poistamaan järjestelmästä | Tiedonhallinta | Tuomo Miettinen | 
+| REQ008 | Järjestelmän pitää pystyä ilmoittamaan missä vaiheessa arviointi on | Tiedonhallinta | Tuomo Miettinen | 
+| REQ009 | Järjestelmän pitää pystyä näyttämään milloin työ on tuotu ja milloin sitä on muokattu | Tiedonhallinta | Tuomo Miettinen | 
+| REQ010 | Palvelun täytyy olla yhteensopiva yleisimpien tiedostomuotojen kanssa | Tiedonhallinta | Tuomo Miettinen | 
 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
 
-tekstiä?
+| ETV001 | Pitää toimia jokaisessa selaimessa | Yhteensopivuus | Tuomo Miettinen | 
+| ETV002 | Pitää olla yhteydessä koulun tietokantaan | Yhteensopivuus | Tuomo Miettinen | 
+| ETV003 | Pitää toimia kaikissa verkoissa | Yhteensopivuus | Tuomo Miettinen | 
+| ETV004 | Järjestelmän täytyy olla vakaa | Versionhallinta | Tuomo Miettinen | 
+| ETV005 | Järjestelmän pitää ilmoittaa muokatuista tiedoista oppilaalle | Tiedonvälitys | Tuomo Miettinen | 
+	
 
 ### Suorituskyky? (Performance)
 
