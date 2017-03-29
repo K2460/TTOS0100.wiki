@@ -95,23 +95,20 @@ Vuorovaikutus ohjaajan ja opiskelijan välillä on jatkuvaa ja kaikki muutokset/
 
 ### Suorituskyky? (Performance)
 
-tekstiä
-
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
+| REQ00x | Järjestelmä ei saa ylikuormittua | Suorituskyky | Tuomo Miettinen | 
+| REQ00x | Järjestelmä ei saa olla ainoastaan yhden palvelimen varassa | Suorituskyky | Tuomo Miettinen | 
 
 
 ### Tietoturva?
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| TT0001 | Yhteyden pitää olla salattu | Tietoturva | Kuka vastaa | 
-| TT0002 | Kirjautuminen min. 2-vaiheinen | Tietoturva | Kuka vastaa | 
-| TT0003 | Jos tulee error käyttäjä ei saa jäädä palveluun | Tietoturva | Kuka vastaa | 
-| TT0004 | Yhteysongelmissa tallentamattomat tiedot jää palvelun välimuistiin | Tietoturva | Kuka vastaa | 
+| TT0001 | Yhteyden pitää olla salattu | Tietoturva | Tuomo Miettinen | 
+| TT0002 | Kirjautuminen min. 2-vaiheinen | Tietoturva | Tuomo Miettinen | 
+| TT0003 | Jos tulee error käyttäjä ei saa jäädä palveluun | Tietoturva | Tuomo Miettinen | 
+| TT0004 | Yhteysongelmissa tallentamattomat tiedot jää palvelun välimuistiin | Tietoturva | Tuomo Miettinen | 
 
 
 ## Palvelu MockUp-prototyyppi
