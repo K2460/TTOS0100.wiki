@@ -59,9 +59,11 @@ Vuorovaikutus ohjaajan ja opiskelijan välillä on jatkuvaa ja kaikki muutokset/
 
 ## Yleiset käyttötapaukset (General Use Cases)
 
-tekstiä
-
-![](https://openclipart.org/image/800px/svg_to_png/28058/cfry-Use-Case.png&disposition=attachment)
+| Käyttötapaus |
+| :-: |
+| [Login](https://github.com/K2460/TTOS0100/wiki/Use-Case-1) | | |
+| [Ominaisuus 2](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
+| [Ominaisuus 3](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
 
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
