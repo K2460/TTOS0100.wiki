@@ -51,7 +51,7 @@ Vuorovaikutus ohjaajan ja opiskelijan välillä on jatkuvaa ja kaikki muutokset/
 
 ## Asiakaspolku (Customer Journey)
 
-![Asiakaspolku](http://imgur.com/X9TYnaN)
+![Asiakaspolku](http://i.imgur.com/X9TYnaN.png)
 
 ## Yleiset käyttötapaukset (General Use Cases)
 
