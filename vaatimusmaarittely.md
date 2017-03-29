@@ -68,7 +68,7 @@ tekstiä
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| TV001 | Vuorovaikutus täytyy toimia järjestelmässä kuittaamalla toiselle osapuolelle muutoksista | Kommunikaatio | Tuomo Miettinen | 
+| TV001 | Vuorovaikutus täytyy toimia järjestelmässä kuittaamalla toiselle osapuolelle muutoksista | Tiedonvälitys | Tuomo Miettinen | 
 | TV002 | Järjestelmä ilmoittaa epäaktiivisuudesta muille käyttäjille | Prosessin eteneminen | Tuomo Miettinen | 
 | TV003 | Ylläpidolla on oikeukset asettaa esim. ohjaajan ja opiskelijan oikeuksia | Käyttöoikeudet | Tuomo Miettinen | 
 | TV004 | Ylläpidon pitää pystyä siirtämään oikeuksia poikkeustilanteissa | Käyttöoikeudet | Tuomo Miettinen | 
