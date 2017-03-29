@@ -68,16 +68,16 @@ tekstiä
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ001 | Vuorovaikutus täytyy toimia järjestelmässä kuittaamalla toiselle osapuolelle muutoksista | Kommunikaatio | Tuomo Miettinen | 
-| REQ002 | Järjestelmä ilmoittaa epäaktiivisuudesta muille käyttäjille | Prosessin eteneminen | Tuomo Miettinen | 
-| REQ003 | Ylläpidolla on oikeukset asettaa esim. ohjaajan ja opiskelijan oikeuksia | Käyttöoikeudet | Tuomo Miettinen | 
-| REQ004 | Ylläpidon pitää pystyä siirtämään oikeuksia poikkeustilanteissa | Käyttöoikeudet | Tuomo Miettinen | 
-| REQ005 | Opiskelijan on mahdollista saada aikaisemmat opinnäytetyöraportin versiot käyttöönsä | Versionhallinta | Tuomo Miettinen | 
-| REQ006 | Ohjaajan pitää pystyä muokkaamaan ja lukemaan raporttia lataamatta sitä | Käyttöoikeudet | Tuomo Miettinen | 
-| REQ007 | Opinnäytetöitä pitää pystyä poistamaan järjestelmästä | Tiedonhallinta | Tuomo Miettinen | 
-| REQ008 | Järjestelmän pitää pystyä ilmoittamaan missä vaiheessa arviointi on | Tiedonhallinta | Tuomo Miettinen | 
-| REQ009 | Järjestelmän pitää pystyä näyttämään milloin työ on tuotu ja milloin sitä on muokattu | Tiedonhallinta | Tuomo Miettinen | 
-| REQ010 | Palvelun täytyy olla yhteensopiva yleisimpien tiedostomuotojen kanssa | Tiedonhallinta | Tuomo Miettinen | 
+| TV001 | Vuorovaikutus täytyy toimia järjestelmässä kuittaamalla toiselle osapuolelle muutoksista | Kommunikaatio | Tuomo Miettinen | 
+| TV002 | Järjestelmä ilmoittaa epäaktiivisuudesta muille käyttäjille | Prosessin eteneminen | Tuomo Miettinen | 
+| TV003 | Ylläpidolla on oikeukset asettaa esim. ohjaajan ja opiskelijan oikeuksia | Käyttöoikeudet | Tuomo Miettinen | 
+| TV004 | Ylläpidon pitää pystyä siirtämään oikeuksia poikkeustilanteissa | Käyttöoikeudet | Tuomo Miettinen | 
+| TV005 | Opiskelijan on mahdollista saada aikaisemmat opinnäytetyöraportin versiot käyttöönsä | Versionhallinta | Tuomo Miettinen | 
+| TV006 | Ohjaajan pitää pystyä muokkaamaan ja lukemaan raporttia lataamatta sitä | Käyttöoikeudet | Tuomo Miettinen | 
+| TV007 | Opinnäytetöitä pitää pystyä poistamaan järjestelmästä | Tiedonhallinta | Tuomo Miettinen | 
+| TV008 | Järjestelmän pitää pystyä ilmoittamaan missä vaiheessa arviointi on | Tiedonhallinta | Tuomo Miettinen | 
+| TV009 | Järjestelmän pitää pystyä näyttämään milloin työ on tuotu ja milloin sitä on muokattu | Tiedonhallinta | Tuomo Miettinen | 
+| TV010 | Palvelun täytyy olla yhteensopiva yleisimpien tiedostomuotojen kanssa | Tiedonhallinta | Tuomo Miettinen | 
 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
