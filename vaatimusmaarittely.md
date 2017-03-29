@@ -41,9 +41,11 @@ Vuorovaikutus ohjaajan ja opiskelijan välillä on jatkuvaa ja kaikki muutokset/
 
 ### Profiilit
 
-- [Markku](Ohjaaja1)
-- [Jari](Ohjaaja2)
-- [Tilaaja](Juntunen)
+- [Ohjaaja 1](Ohjaaja1)
+- [Ohjaaja 2](Ohjaaja2)
+- [Tilaaja](Tilaaja)
+- [Vertainen](Vertainen)
+- [Opiskelija](Opiskelija)
 
 ## Asiakaspolku (Customer Journey)
 
