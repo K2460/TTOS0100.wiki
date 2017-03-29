@@ -53,6 +53,10 @@ Vuorovaikutus ohjaajan ja opiskelijan välillä on jatkuvaa ja kaikki muutokset/
 
 ![Asiakaspolku](http://i.imgur.com/X9TYnaN.png)
 
+## Touchpoint
+
+![Touchpoint](http://i.imgur.com/7DVAgKE.png)
+
 ## Yleiset käyttötapaukset (General Use Cases)
 
 tekstiä
