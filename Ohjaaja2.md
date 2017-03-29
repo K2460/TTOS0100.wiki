@@ -1,4 +1,4 @@
-# Profiili nro 2
+# Ohjaaja2
 
 
 ![](http://st2.depositphotos.com/1070466/7881/v/170/depositphotos_78819886-stock-illustration-vector-businessman-avatar-profile-picture.jpg)
@@ -14,7 +14,7 @@ Jarilla ei ole lemmikkejä
 
 ### Ryhmä/segmentti:
 
-Mahdollinen asiakas
+Ohjaaja
 
 ### Välineet ja vehkeet:
 
