@@ -82,6 +82,8 @@ tekstiä
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
 
+| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
+|:-:|:-:|:-:|:-:|
 | ETV001 | Pitää toimia jokaisessa selaimessa | Yhteensopivuus | Tuomo Miettinen | 
 | ETV002 | Pitää olla yhteydessä koulun tietokantaan | Yhteensopivuus | Tuomo Miettinen | 
 | ETV003 | Pitää toimia kaikissa verkoissa | Yhteensopivuus | Tuomo Miettinen | 
