@@ -77,7 +77,7 @@ tekstiä
 | TV007 | Opinnäytetöitä pitää pystyä poistamaan järjestelmästä | Tiedonhallinta | Tuomo Miettinen | 
 | TV008 | Järjestelmän pitää pystyä ilmoittamaan missä vaiheessa arviointi on | Tiedonhallinta | Tuomo Miettinen | 
 | TV009 | Järjestelmän pitää pystyä näyttämään milloin työ on tuotu ja milloin sitä on muokattu | Tiedonhallinta | Tuomo Miettinen | 
-| TV010 | Palvelun täytyy olla yhteensopiva yleisimpien tiedostomuotojen kanssa | Tiedonhallinta | Tuomo Miettinen | 
+| TV010 | Palvelun täytyy olla yhteensopiva yleisimpien tiedostomuotojen kanssa | Yhteensopivuus | Tuomo Miettinen | 
 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
