@@ -6,4 +6,4 @@
 
 ### Välineet ja vehkeet:
 
-Pesäpallomaila
+2KG SIIKA
