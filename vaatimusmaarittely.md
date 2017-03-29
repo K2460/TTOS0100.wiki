@@ -46,6 +46,7 @@ Vuorovaikutus ohjaajan ja opiskelijan välillä on jatkuvaa ja kaikki muutokset/
 - [Tilaaja](Tilaaja)
 - [Vertainen](Vertainen)
 - [Opiskelija](Opiskelija)
+- [Koulutusvastaava](Koulutusvastaava)
 
 ## Asiakaspolku (Customer Journey)
 
