@@ -47,7 +47,7 @@ Vuorovaikutus ohjaajan ja opiskelijan välillä on jatkuvaa ja kaikki muutokset/
 - [Vertainen](Vertainen)
 - [Opiskelija](Opiskelija)
 - [Koulutusvastaava](Koulutusvastaava)
-- [EvilGenius/Hackerdude](Hakkeri/pahanilmanlintu)
+- [EvilGenius/Hackerdude](EvilGeniusHackerdude)
 
 ## Asiakaspolku (Customer Journey)
 
