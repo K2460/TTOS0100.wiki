@@ -63,7 +63,6 @@ Vuorovaikutus ohjaajan ja opiskelijan välillä on jatkuvaa ja kaikki muutokset/
 | :-: |
 | [Login](https://github.com/K2460/TTOS0100/wiki/Use-Case-1) | | |
 | [Versionhallinta](https://github.com/K2460/TTOS0100/wiki/Use-Case-2) | | |
-| [Ominaisuus 3](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
 
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
@@ -123,4 +122,3 @@ prototyyppi
 | :-: |
 | [Login](https://github.com/K2460/TTOS0100/wiki/Use-Case-1) | | |
 | [Versionhallinta](https://github.com/K2460/TTOS0100/wiki/Use-Case-2) | | |
-| [Ominaisuus 3](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
