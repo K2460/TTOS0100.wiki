@@ -4,6 +4,8 @@
 
 ## Hahmotelma
 
+![](http://i.imgur.com/V1YYKxP.png)
+
 ### Ominaisuuden luoja: Tuomo Miettinen
 
 * Versio 1.0
