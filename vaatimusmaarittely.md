@@ -122,5 +122,5 @@ prototyyppi
 | Ominaisuus |
 | :-: |
 | [Login](https://github.com/K2460/TTOS0100/wiki/Use-Case-1) | | |
-| [Ominaisuus 2](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
+| [Versionhallinta](https://github.com/K2460/TTOS0100/wiki/Use-Case-2) | | |
 | [Ominaisuus 3](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
