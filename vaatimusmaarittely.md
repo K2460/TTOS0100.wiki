@@ -113,7 +113,7 @@ Vuorovaikutus ohjaajan ja opiskelijan välillä on jatkuvaa ja kaikki muutokset/
 ## Palvelu MockUp-prototyyppi
 
 
-prototyyppi
+[Linkki MockUppiin](https://ninjamock.com/s/S6QQJ)
 
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
